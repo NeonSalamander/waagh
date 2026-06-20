@@ -1,0 +1,22 @@
+# Скомпилированные файлы приложений (bin) и библиотек (lib)
+/target/
+**/*.rs.bk
+
+# Исполняемые файлы, созданные rustc (без Cargo)
+hello_world
+main
+example
+
+# Локальные файлы конфигурации Cargo
+Cargo.lock
+
+# Документация, созданная с помощью cargo doc
+/doc/
+
+# Временные файлы редакторов и IDE
+.idea/
+.vscode/
+*.rs.user
+*.swp
+*.swo
+*~
